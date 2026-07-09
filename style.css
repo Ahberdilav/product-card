@@ -12,19 +12,21 @@ body  {
     background-position: 84px 0px;
     background-size: 790px 697px;
     max-width: 1800px;
+    margin-bottom: 116px;
 }
 
-.title {
+.page-title {
     font-size: 70px;
     font-weight:400;
     margin-top: 220px;
+    margin-bottom: 110px;
     letter-spacing:5px;
     line-height: 78px;
     text-align: center;
     color:#515076
 }
 
-.product-title {
+.product-card__skin-type {
     font-family:Montserrat;
     font-size: 12px;
     font-weight:400;
@@ -32,13 +34,13 @@ body  {
     text-align:left;
     color:#A5A3B9
 }
-.products {
+.products-grid {
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
     gap:45px;
     max-width:1400px;
-    margin-top:116px;
+
 
     }
 
@@ -57,17 +59,17 @@ body  {
 .product-card:hover {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 }
-.photos-of-cosmetics {
+.product-card__image {
     width: 100%;
 }
-.product-name {
+.product-card__name {
     font-size: 20px;
     line-height: 27px;
     color: #515076;
 
     text-align: left;
 }
-.product-description {
+.product-card__description {
     font-weight: 400;
     font-style: regular;
     font-size: 13px;
@@ -75,7 +77,7 @@ body  {
     text-align: left;
     color: #515076;
 }
-.structure {
+.product-card__structure {
     font-weight: 400;
     font-style: regular;
     font-size: 13px;
@@ -83,7 +85,8 @@ body  {
     text-align: left;
     color: #515076;
 }
-.composition-list {
+
+.product-card__composition-list {
     font-weight: 400;
     font-style: regular;
     font-size: 13px;
@@ -92,17 +95,18 @@ body  {
     list-style-type: circle;
     color: #515076;
 }
-.composition-list li {
+.product-card__composition-item {
     font-weight: 400;
     font-style: regular;
     font-size: 13px;
     line-height: 18px;
     text-align: left;
+    list-style-type: circle;
     color: #515076;
 }
 
 
-.price {
+.product-card__price {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
@@ -112,7 +116,7 @@ body  {
     color: #515076;
 }
 
-.price-label {
+.product-card__price-label {
     font-weight: 700;
     font-size: 20px;
     line-height: 24px;
@@ -121,7 +125,7 @@ body  {
 
 
 
-.price-value {
+.product-card__price-value {
     font-weight: 400;
     font-size: 20px;
     line-height: 24px;
