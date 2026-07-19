@@ -14,9 +14,8 @@ const toggleColorCards = document.querySelectorAll('.product-card');
 const toggleColorButton = document.querySelector('#toggle-color');
 
 toggleColorButton.addEventListener('click', () => {
-const currentColor = productCards[0].style.backgroundColor;
-productCards.forEach(card => {
-    card.style.backgroundColor = currentColor === 'red' ? 'yellow' : 'red';
+toggleColorCards.forEach(card=>{
+card.classList.toggle('red');
 });
 });
 
@@ -51,6 +50,7 @@ const outputLogButton = document.querySelector('#output-console-log');
 outputLogButton.addEventListener('click', () => outputConsoleLog('ДЗ №6'));
 function outputConsoleLog(message){
 console.log(message);
+alert(message);
 }
 
 // Вывод заголовка страницы в консоль лог
