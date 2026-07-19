@@ -1,127 +1,144 @@
 * {
-    box-sizing: border-box;
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
 }
 
 
 body  {
-    font-family: Montserrat;
-    font-size: 13px;
-    line-height: 18px;
+    font-family:Montserrat;
+    font-size:13px;
+    line-height:18px;
     background-image:url('images/fon_1.png');
     background-repeat:no-repeat;
-    background-position: 84px 0px;
-    background-size: 790px 697px;
-    max-width: 1800px;
+    background-position:84px 0px;
+    background-size:790px 697px;
+    max-width:1800px;
+    margin-bottom:116px;
 }
 
-.title {
-    font-size: 70px;
+.page-title {
+    font-size:70px;
     font-weight:400;
-    margin-top: 220px;
+    margin-top:220px;
+    margin-bottom:110px;
     letter-spacing:5px;
-    line-height: 78px;
-    text-align: center;
+    line-height:78px;
+    text-align:center;
     color:#515076
 }
 
-.product-title {
+.product-card__skin-type {
     font-family:Montserrat;
-    font-size: 12px;
+    margin-top:30px;
+    font-size:12px;
     font-weight:400;
     line-height:24px;
     text-align:left;
     color:#A5A3B9
 }
-.products {
+.products-grid {
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
     gap:45px;
     max-width:1400px;
-    margin-top:116px;
+
 
     }
 
 .product-card {
     background:#F7F7FA;
-    flex: 1 1 1 340px;
-    max-width: 340px;
-    border: 1px solid #ddd;
-    border-radius: 3px;
-    padding: 25px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
-    transition: 0.2s;
-    flex-direction: column;
+    max-width:340px;
+    border:1px solid #ddd;
+    border-radius:3px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0, 0, 0, 0.6);
+    transition:0.2s;
 }
 
 .product-card:hover {
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    box-shadow:0 8px 24px rgba(0, 0, 0, 0.12);
 }
-.photos-of-cosmetics {
+.product-card__image {
     width: 100%;
 }
-.product-name {
-    font-size: 20px;
-    line-height: 27px;
-    color: #515076;
-
-    text-align: left;
+.product-card__name {
+    font-size:20px;
+    line-height:27px;
+    color:#515076;
+    margin: 5px 0;
+    text-align:left;
 }
-.product-description {
-    font-weight: 400;
-    font-style: regular;
-    font-size: 13px;
-    line-height: 18px;
-    text-align: left;
-    color: #515076;
+.product-card__description {
+    font-weight:400;
+    font-style:regular;
+    font-size:13px;
+    line-height:18px;
+    text-align:left;
+    margin-bottom:15px;
+    color:#515076;
 }
-.structure {
-    font-weight: 400;
-    font-style: regular;
-    font-size: 13px;
-    line-height: 18px;
-    text-align: left;
-    color: #515076;
+.product-card__structure {
+    font-weight:400;
+    font-style:regular;
+    font-size:13px;
+    line-height:18px;
+    text-align:left;
+    color:#515076;
 }
-.composition-list {
-    font-weight: 400;
-    font-style: regular;
-    font-size: 13px;
-    line-height: 18px;
-    text-align: left;
-    list-style-type: circle;
-    color: #515076;
+.product-card__composition-title {
+    font-weight:400;
+    font-style:regular;
+    font-size:13px;
+    line-height:18px;
+    text-align:left;
+    margin:0;
+    color:#515076;
 }
-.composition-list li {
-    font-weight: 400;
-    font-style: regular;
-    font-size: 13px;
-    line-height: 18px;
-    text-align: left;
-    color: #515076;
+.product-card__composition-list {
+    font-weight:400;
+    font-style:regular;
+    font-size:13px;
+    line-height:18px;
+    text-align:left;
+    padding-left:15px;
+    margin:5px 0;
+    color:#515076;
 }
-
-
-.price {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-weight: 400;
-    font-size: 20px;
-    line-height: 24px;
-    color: #515076;
-}
-
-.price-label {
-    font-weight: 700;
-    font-size: 20px;
-    line-height: 24px;
-    color: #515076;
+.product-card__composition-item {
+    font-weight:400;
+    font-style:regular;
+    font-size:13px;
+    line-height:18px;
+    text-align:left;
+    margin-bottom:5px;
+    list-style-type:circle;
+    color:#515076;
 }
 
 
+.product-card__price {
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    font-weight:400;
+    font-size:20px;
+    line-height:24px;
+    margin-top:25px;
+    color:#515076;
+}
 
-.price-value {
+.product-card__price-label {
+    font-weight:700;
+    font-size:20px;
+    line-height:24px;
+    color:#515076;
+}
+
+
+
+.product-card__price-value {
     font-weight: 400;
     font-size: 20px;
     line-height: 24px;
