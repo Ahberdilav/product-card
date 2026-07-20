@@ -8,15 +8,11 @@ changeColorAllCard.addEventListener('click', () => {
 productCards.forEach(card => {card.style.backgroundColor = 'green'});
 });
 
-// Покрасить все карточки с переключением цвета
+// Покрасить кнопку с переключением цвета
 
-const toggleColorCards = document.querySelectorAll('.product-card');
-const toggleColorButton = document.querySelector('#toggle-color');
-
-toggleColorButton.addEventListener('click', () => {
-toggleColorCards.forEach(card=>{
-card.classList.toggle('red');
-});
+const toggleColorButton = document.querySelector('#toggle-color-button');
+    toggleColorButton.addEventListener('click',() => {
+        toggleColorButton.classList.toggle('red');
 });
 
 // Покрасить первую карточку
