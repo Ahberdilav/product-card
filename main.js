@@ -35,9 +35,7 @@ const answer = confirm('Вы действительно хотите откры�
 
 if (answer===true) {
 window.open('https://www.google.com', '_blank');
-} else {
-return;
-}
+} 
 }
 
 // Вывод консоль лог
