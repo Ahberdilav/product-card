@@ -21,9 +21,9 @@ const product =("giftSet");
 const price = 4750;
 function budget(myBudget) {
     if (myBudget >= price) {
-        console.log("Вы можете купить этот товар.");
+        console.log(`${product} приобретён. Спасибо за покупку!`);
     } else {
-        console.log("Недостаточно средств для покупки.");
+        console.log(`Вам не хватает ${price - myBudget}.`);
     }
 }
 budget(5000); 
